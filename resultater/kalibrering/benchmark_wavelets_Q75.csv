@@ -1,0 +1,46 @@
+CVD_Profile,Transform,Quality,Levels,Compressed_Bytes,Raw_Bytes,BPP,Compression_Ratio,Saving_vs_Std_JPEG_Pct,Saving_vs_CVD_DCT_Pct,RGB_PSNR_dB,CVD_PSNR_dB,Encode_Time_ms
+Normal,Standard JPEG (DCT + Huffman),75,0,7690,196608,0.9387,25.567,0.0,-33.58,30.53,30.53,36.81
+Normal,CVD-DCT + CVD-MAC,75,0,5757,196608,0.7028,34.151,25.14,0.0,30.53,30.53,69.07
+Normal,Wavelet: Haar (db1) + CVD-MAC,75,3,4202,196608,0.5129,46.789,45.36,27.01,29.86,29.86,54.34
+Normal,Wavelet: CDF 5/3 (LeGall) + CVD-MAC,75,3,4031,196608,0.4921,48.774,47.58,29.98,29.68,29.68,55.14
+Normal,Wavelet: CDF 9/7 (JPEG2000) + CVD-MAC,75,3,4264,196608,0.5205,46.109,44.55,25.93,30.0,30.0,58.45
+Normal,Wavelet: Daubechies db2 + CVD-MAC,75,3,4461,196608,0.5446,44.073,41.99,22.51,29.83,29.83,58.73
+Normal,Wavelet: Daubechies db4 + CVD-MAC,75,3,4770,196608,0.5823,41.218,37.97,17.14,29.72,29.72,65.09
+Normal,Wavelet: Symlet sym4 + CVD-MAC,75,3,4487,196608,0.5477,43.817,41.65,22.06,29.87,29.87,63.07
+Normal,Wavelet: Coiflet coif1 + CVD-MAC,75,3,4555,196608,0.556,43.163,40.77,20.88,29.76,29.76,61.58
+Protanopi (Rød-blind),Standard JPEG (DCT + Huffman),75,0,7690,196608,0.9387,25.567,0.0,-39.67,30.53,31.09,36.9
+Protanopi (Rød-blind),CVD-DCT + CVD-MAC,75,0,5506,196608,0.6721,35.708,28.4,0.0,24.68,31.03,62.15
+Protanopi (Rød-blind),Wavelet: Haar (db1) + CVD-MAC,75,3,3868,196608,0.4722,50.829,49.7,29.75,24.2,30.16,46.16
+Protanopi (Rød-blind),Wavelet: CDF 5/3 (LeGall) + CVD-MAC,75,3,3675,196608,0.4486,53.499,52.21,33.25,24.23,30.38,46.4
+Protanopi (Rød-blind),Wavelet: CDF 9/7 (JPEG2000) + CVD-MAC,75,3,3855,196608,0.4706,51.001,49.87,29.99,24.28,30.52,48.28
+Protanopi (Rød-blind),Wavelet: Daubechies db2 + CVD-MAC,75,3,4232,196608,0.5166,46.457,44.97,23.14,24.01,30.33,52.64
+Protanopi (Rød-blind),Wavelet: Daubechies db4 + CVD-MAC,75,3,4301,196608,0.525,45.712,44.07,21.89,23.74,30.15,59.58
+Protanopi (Rød-blind),Wavelet: Symlet sym4 + CVD-MAC,75,3,4056,196608,0.4951,48.473,47.26,26.33,23.95,30.32,69.56
+Protanopi (Rød-blind),Wavelet: Coiflet coif1 + CVD-MAC,75,3,4314,196608,0.5266,45.574,43.9,21.65,23.98,30.32,55.05
+Deuteranopi (Grønn-blind),Standard JPEG (DCT + Huffman),75,0,7690,196608,0.9387,25.567,0.0,-92.39,30.53,31.88,38.17
+Deuteranopi (Grønn-blind),CVD-DCT + CVD-MAC,75,0,3997,196608,0.4879,49.189,48.02,0.0,25.68,30.71,53.95
+Deuteranopi (Grønn-blind),Wavelet: Haar (db1) + CVD-MAC,75,3,2815,196608,0.3436,69.843,63.39,29.57,25.06,30.42,42.3
+Deuteranopi (Grønn-blind),Wavelet: CDF 5/3 (LeGall) + CVD-MAC,75,3,2800,196608,0.3418,70.217,63.59,29.95,25.07,30.38,39.12
+Deuteranopi (Grønn-blind),Wavelet: CDF 9/7 (JPEG2000) + CVD-MAC,75,3,3048,196608,0.3721,64.504,60.36,23.74,25.13,30.34,43.13
+Deuteranopi (Grønn-blind),Wavelet: Daubechies db2 + CVD-MAC,75,3,3196,196608,0.3901,61.517,58.44,20.04,24.9,30.38,59.92
+Deuteranopi (Grønn-blind),Wavelet: Daubechies db4 + CVD-MAC,75,3,3478,196608,0.4246,56.529,54.77,12.98,24.65,29.93,50.96
+Deuteranopi (Grønn-blind),Wavelet: Symlet sym4 + CVD-MAC,75,3,3256,196608,0.3975,60.383,57.66,18.54,24.98,30.24,52.62
+Deuteranopi (Grønn-blind),Wavelet: Coiflet coif1 + CVD-MAC,75,3,3291,196608,0.4017,59.741,57.2,17.66,24.95,30.45,49.66
+Tritanopi (Blå-gul-blind),Standard JPEG (DCT + Huffman),75,0,7690,196608,0.9387,25.567,0.0,-46.23,30.53,29.84,36.69
+Tritanopi (Blå-gul-blind),CVD-DCT + CVD-MAC,75,0,5259,196608,0.642,37.385,31.61,0.0,26.35,28.96,60.53
+Tritanopi (Blå-gul-blind),Wavelet: Haar (db1) + CVD-MAC,75,3,3669,196608,0.4479,53.586,52.29,30.23,25.52,28.44,44.82
+Tritanopi (Blå-gul-blind),Wavelet: CDF 5/3 (LeGall) + CVD-MAC,75,3,3554,196608,0.4338,55.32,53.78,32.42,25.29,27.83,45.01
+Tritanopi (Blå-gul-blind),Wavelet: CDF 9/7 (JPEG2000) + CVD-MAC,75,3,3732,196608,0.4556,52.682,51.47,29.04,25.65,28.27,45.88
+Tritanopi (Blå-gul-blind),Wavelet: Daubechies db2 + CVD-MAC,75,3,3940,196608,0.481,49.901,48.76,25.08,25.02,28.21,51.39
+Tritanopi (Blå-gul-blind),Wavelet: Daubechies db4 + CVD-MAC,75,3,4209,196608,0.5138,46.711,45.27,19.97,24.94,27.91,54.74
+Tritanopi (Blå-gul-blind),Wavelet: Symlet sym4 + CVD-MAC,75,3,3951,196608,0.4823,49.762,48.62,24.87,25.33,28.34,51.75
+Tritanopi (Blå-gul-blind),Wavelet: Coiflet coif1 + CVD-MAC,75,3,4030,196608,0.4919,48.786,47.59,23.37,25.0,28.07,51.82
+Akromatopsi (Total),Standard JPEG (DCT + Huffman),75,0,7690,196608,0.9387,25.567,0.0,-87.7,30.53,40.18,36.84
+Akromatopsi (Total),CVD-DCT + CVD-MAC,75,0,4097,196608,0.5001,47.988,46.72,0.0,14.07,43.24,61.58
+Akromatopsi (Total),Wavelet: Haar (db1) + CVD-MAC,75,3,2549,196608,0.3112,77.131,66.85,37.78,14.09,40.93,50.94
+Akromatopsi (Total),Wavelet: CDF 5/3 (LeGall) + CVD-MAC,75,3,2424,196608,0.2959,81.109,68.48,40.83,14.09,41.48,47.94
+Akromatopsi (Total),Wavelet: CDF 9/7 (JPEG2000) + CVD-MAC,75,3,2547,196608,0.3109,77.192,66.88,37.83,14.08,41.37,47.26
+Akromatopsi (Total),Wavelet: Daubechies db2 + CVD-MAC,75,3,2816,196608,0.3438,69.818,63.38,31.27,14.08,41.12,64.11
+Akromatopsi (Total),Wavelet: Daubechies db4 + CVD-MAC,75,3,2932,196608,0.3579,67.056,61.87,28.44,14.08,40.35,59.83
+Akromatopsi (Total),Wavelet: Symlet sym4 + CVD-MAC,75,3,2738,196608,0.3342,71.807,64.4,33.17,14.08,41.02,58.23
+Akromatopsi (Total),Wavelet: Coiflet coif1 + CVD-MAC,75,3,2876,196608,0.3511,68.362,62.6,29.8,14.08,40.93,57.99
