@@ -1,6 +1,16 @@
 # CVD-Tilpasset Wavelet vs. DCT Pipeline (med CVD-MAC)
 
-> **Forskningsartikkel:** *Multiresolution Wavelet Transforms and CVD-MAC Entropy Coding for Color Vision Deficiency*
+> **Forskningsartikkel:** [*Multiresolution Wavelet Transforms and CVD-MAC Entropy Coding for Color Vision Deficiency*](paper/CVD_Wavelet_vs_DCT_Paper.pdf)
+
+## Resultatbilder
+
+### Naturlig fotografi (Scarlet Macaw)
+![BD-Rate matrise](resultater/ai_papegoye/visualisering_bdrate_matrise.png)
+![RD-kurver CVD](resultater/ai_papegoye/visualisering_rd_kurver_cvd.png)
+
+### Kalibreringsmål (ColorChecker + Ishihara)
+![BD-Rate matrise kalibrering](resultater/kalibrering/visualisering_bdrate_matrise.png)
+![Wavelets vs DCT Q75](resultater/kalibrering/visualisering_wavelets_vs_dct_Q75.png)
 
 Videreutvikling av den vinnende **CVD-MAC**-løsningen der 8×8 DCT erstattes og sammenlignes direkte mot **7 ulike multi-level 2D wavelets** (implementert fra bunnen uten eksterne wavelet-biblioteker) på tvers av alle 5 synsprofiler:
 - **Normalt syn**
