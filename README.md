@@ -3,7 +3,7 @@
 > **Forskningsartikkel:** [*Multiresolution Wavelet Transforms and CVD-MAC Entropy Coding for Color Vision Deficiency*](paper/CVD_Wavelet_vs_DCT_Paper.pdf)
 
 ## Arkitektur
-<img width="2000" height="2588" alt="image" src="https://github.com/user-attachments/assets/e3e5abe3-407c-4e97-bd19-d1d911fe4149" />
+<img width="505" height="159" alt="image" src="https://github.com/user-attachments/assets/43f013c3-c281-4918-b90c-7c0ffa65e5ae" />
 
 ## Resultatbilder
 
